@@ -1,0 +1,2 @@
+-e ./packages/markitdown-mcp
+uvicorn>=0.30,<1
